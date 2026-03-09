@@ -1,0 +1,21 @@
+<div class="max-w-xl mx-auto p-6" *ngIf="product">
+  <h1 class="text-2xl font-bold mb-4">Edit Product</h1>
+
+  <form (ngSubmit)="submit()" class="space-y-4">
+    <input [(ngModel)]="product.title" name="title" class="border p-2 w-full" />
+
+    <input [(ngModel)]="product.price" name="price" type="number" class="border p-2 w-full" />
+
+    <input [(ngModel)]="product.category" name="category" class="border p-2 w-full" />
+
+    <input [(ngModel)]="product.image" name="image" class="border p-2 w-full" />
+
+    <textarea
+      [(ngModel)]="product.description"
+      name="description"
+      class="border p-2 w-full"
+    ></textarea>
+
+    <button class="bg-blue-600 text-white px-4 py-2 rounded">Update</button>
+  </form>
+</div>
